@@ -1,0 +1,21 @@
+References,Qty 2ch,Qty 3ch,Value,MPN,Source,Order link,KiCad footprint
+J1 J2 J3,2,3,BNC,031-5539,TME,https://www.tme.eu/en/details/031-5539/bnc-connectors/amphenol-rf/,Connector_Coaxial:BNC_Amphenol_031-5539_Vertical
+U1 U2 U3,2,3,OPA333,OPA333AIDBVR,C30878,https://www.lcsc.com/product-detail/C30878.html,Package_TO_SOT_SMD:SOT-23-5
+R1 R3 R5,2,3,10k 0.1%,RT0603BRD0710KL,C95204,https://www.lcsc.com/product-detail/C95204.html,Resistor_SMD:R_0603_1608Metric
+C1 C2 C4 C5 C7 C8,4,6,10n C0G,C0805X103J3GECAUTO,C2238330,https://www.lcsc.com/product-detail/C2238330.html,Capacitor_SMD:C_0805_2012Metric
+R2 R4 R6,2,3,100,0603WAF1000T5E,C22775,https://www.lcsc.com/product-detail/C22775.html,Resistor_SMD:R_0603_1608Metric
+C3 C6 C9 C11 C13 C16,5,6,100n,CC0603KRX7R9BB104,C14663,https://www.lcsc.com/product-detail/C14663.html,Capacitor_SMD:C_0603_1608Metric
+U4,1,1,MCP3562R-E/ST,MCP3562R-E/ST,C1020088,https://www.lcsc.com/product-detail/C1020088.html,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+C10 C12 C14 C15 C18 C19 C20 C21,8,8,1u,CL10A105KB8NNNC,C15849,https://www.lcsc.com/product-detail/C15849.html,Capacitor_SMD:C_0603_1608Metric
+U5,1,1,ESP32-S3-WROOM-1-N8,ESP32-S3-WROOM-1-N8,C2913198,https://www.lcsc.com/product-detail/C2913198.html,RF_Module:ESP32-S3-WROOM-1
+R7 R8 R9 R10 R15,5,5,10k,0603WAF1002T5E,C25804,https://www.lcsc.com/product-detail/C25804.html,Resistor_SMD:R_0603_1608Metric
+SW1 SW2,2,2,push,KMR221GLFS,C72443,https://www.lcsc.com/product-detail/C72443.html,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2
+C17 C22,2,2,10u,CL21A106KAYNNNE,C15850,https://www.lcsc.com/product-detail/C15850.html,Capacitor_SMD:C_0805_2012Metric
+D1,1,1,USBLC6-2SC6,USBLC6-2SC6,C7519,https://www.lcsc.com/product-detail/C7519.html,Package_TO_SOT_SMD:SOT-23-6
+R11 R12,2,2,22,0603WAF220JT5E,C23345,https://www.lcsc.com/product-detail/C23345.html,Resistor_SMD:R_0603_1608Metric
+J4,1,1,USB4105-GF-A,USB4105-GF-A,C3020560,https://www.lcsc.com/product-detail/C3020560.html,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+R13 R14,2,2,5k1,0603WAF5101T5E,C23186,https://www.lcsc.com/product-detail/C23186.html,Resistor_SMD:R_0603_1608Metric
+U6,1,1,TPS7A2033PDBVR,TPS7A2033PDBVR,C2862740,https://www.lcsc.com/product-detail/C2862740.html,Package_TO_SOT_SMD:SOT-23-5
+U7,1,1,AP2112K-3.3TRG1,AP2112K-3.3TRG1,C51118,https://www.lcsc.com/product-detail/C51118.html,Package_TO_SOT_SMD:SOT-23-5
+R16,1,1,510,0603WAF5100T5E,C23193,https://www.lcsc.com/product-detail/C23193.html,Resistor_SMD:R_0603_1608Metric
+External heads,2,3,Si detector,SM1PD1B,Thorlabs,https://www.thorlabs.com/item/SM1PD1B,External
