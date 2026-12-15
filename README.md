@@ -2,7 +2,7 @@
 
 [View the A3 schematic](Reader.pdf) · [Order list](BOM.csv) · [Editable project](Reader.kicad_pro)
 
-This prototype samples two or three SM1PD1B heads simultaneously during a motorized attenuator sweep. The intended source is a fiber-coupled diode at 520 or 1064 nm below 100 mW. The optical system is expected to reach at most about 1000:1 extinction. PCB layout, firmware and bench qualification remain open.
+This prototype samples two or three SM1PD1B heads simultaneously during a motorized attenuator sweep. The intended source is a fiber-coupled diode at 520 or 1064 nm below 100 mW. The optical system is expected to reach at most about 1000:1 extinction. The first PCB layout is routed. Firmware and bench qualification remain open.
 
 Open Reader.kicad_pro in KiCad 10 with the standard footprint and 3D packages installed. Keep Reader.kicad_sym and sym-lib-table beside the schematic. Rev B replaces the multiplexed ADC, changes the module footprint and adds a negative supply. A Rev A PCB cannot accept these changes as substitutions.
 
@@ -13,6 +13,33 @@ Open Reader.kicad_pro in KiCad 10 with the standard footprint and 3D packages in
 | J3 | After second Brewster window | AIN2P, pin 7 | Omit J3, U3, R5, R6, C7, C8, C9 and C30 |
 
 The BOM covers 55 or 63 board components plus the external heads. Use a BNC cable per head without a 50 Ω termination. Ground each shell (anode). Each centre conductor (cathode) connects to a virtual ground. The three ADC negative inputs return to local analog ground. Disable channel 2 in the two-head build and respect the ADC frame format.
+
+## Four-layer PCB draft
+
+[Open the board](Reader.kicad_pcb) · [Dimensioned top view](Layout.png)
+
+![Top copper and BNC plug clearance](Layout.png)
+
+The 80 × 78 mm board has top-side placement throughout, including vertical through-hole BNC jacks and J5. USB-C faces the top edge in the drawing. Coordinates below are in millimetres from the upper left, with Y increasing downward.
+
+| Feature | X | Y |
+| --- | --- | --- |
+| J1, J2, J3 centre contacts | 11 | 14, 39, 64 |
+| Four M3 clearance holes, Ø3.2 | 23, 76 | 4, 74 |
+| USB-C centreline at edge | 56.5 | 0 |
+
+At 25 mm pitch, two 16 mm collars leave 9 mm between them. The dashed circles are planning envelopes. Check the actual plug grips, bayonet rotation, panel thickness and wrench access before making an enclosure. The inner mounting holes are set back to clear the BNC hardware.
+
+| Layer | Use |
+| --- | --- |
+| F.Cu | All components, detector and feedback paths, USB and most signals |
+| In1.Cu | Continuous ground reference |
+| In2.Cu | Analog 3.3 V on the left and digital 3.3 V on the right |
+| B.Cu | Ground pour, negative supply, selected SPI and power routes |
+
+Both variants use the same copper. Check the two-head population omissions in the table above. KiCad 10.0.8 found zero DRC violations, unconnected items or schematic parity issues after zone refill. Repeat with `kicad-cli pcb drc --refill-zones --schematic-parity --exit-code-violations Reader.kicad_pcb`.
+
+**Before fabrication** confirm the fabricator's 1.6 mm stackup and impedance. The main USB pair is 0.18 mm wide with 0.20 mm edge gap over In1, with local fanout at the pads. Adjust for 90 Ω differential on the selected stackup. Review the oscillator land difference below, module thermal pad drilling (0.20 mm), tenting and assembly process. Ordinary routing vias are 0.55/0.25 mm. Validate the actual mating parts, TIA stability, dark noise and switching pickup on hardware.
 
 ## Analog range
 
