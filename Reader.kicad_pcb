@@ -159,6 +159,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b05dc75-57c2-464c-9026-a72886e7e439")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0ff2aacd-594b-4090-88c0-03d2ebe900ae")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -343,6 +355,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ca07228e-5bdd-4206-8734-b920b2609bcf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C23186"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6bd9006-8bea-426e-8cb3-9dfd3a0a62bc")
 			(effects
 				(font
 					(size 1 1)
@@ -541,6 +565,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2238330"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2dbea4e1-0d13-4403-98af-0221b536e603")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/259a5244-6536-4943-84c4-f56069cb0904")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -725,6 +761,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5129979e-d96f-4eb8-87fd-f8b4d4b2c985")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C519556"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1e12558-5b41-408f-be2f-3b44d103a76a")
 			(effects
 				(font
 					(size 1 1)
@@ -923,6 +971,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C860067"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "83e1f8ea-dd60-4fd7-9db6-2b98d1284d83")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/018750d8-32fe-44dc-afab-e8864d7f6657")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -1107,6 +1167,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "888d3118-960a-48fa-912b-fada0a9dd60f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C5215163"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b580cd7-5818-42a0-9ac8-5a780614b4a2")
 			(effects
 				(font
 					(size 1 1)
@@ -1808,6 +1880,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C1671620"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5738582-9dac-4eaf-84c0-15209e62a91b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/138e8cbc-bef2-45a7-bddc-ffcbe201e886")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -2241,6 +2325,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef3d37ce-e7b9-4151-8c3d-04be58fd9b6a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/2d91d563-23f0-481e-8b86-e63a8c7b7085")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -2425,6 +2521,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0e9ab13b-0be1-41ae-973e-bb684b4b1b64")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C15849"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0be30a2c-9b85-4d51-9485-3c820e057495")
 			(effects
 				(font
 					(size 1 1)
@@ -2729,6 +2837,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C22775"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0651cda1-2846-4621-997e-78d1c059ff86")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/340c7279-538d-4427-ada8-985abb3863e9")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -2920,6 +3040,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2238330"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b14da10-f2e8-4d4b-902c-071ef46e7952")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/7aa8b6f2-4a6c-4af9-9afc-74fb2349b430")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -3104,6 +3236,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "224049cc-6971-4e20-8135-b68156733289")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C22775"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc9e5cb1-40ab-4871-bb62-28de8e1a8670")
 			(effects
 				(font
 					(size 1 1)
@@ -3401,6 +3545,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7f882fbc-2a7f-4442-b363-e9b1e4d52d6b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C2862740"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "703249dd-3837-4c28-9dbc-56b7aa5375d3")
 			(effects
 				(font
 					(size 1 1)
@@ -3876,6 +4032,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C15850"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa1c0ed8-b11d-4e6e-b2e8-a457c884318b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48b330ce-cc10-4e0f-b16d-a59fab24cdb5")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -4060,6 +4228,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2e60f809-d87a-47f2-937e-6d40fad6847e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C15849"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bea6ff96-c1a1-4ea9-bc4f-deb8247d2cac")
 			(effects
 				(font
 					(size 1 1)
@@ -4258,6 +4438,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4667102c-cb50-4064-ab80-0689f8e34a98")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8a6af784-eff9-4c76-bacc-d3797efc7cb9")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -4442,6 +4634,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1468e591-96f4-4d41-b4d6-5f01530e3347")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d360fb2b-d012-40b9-9b38-29bdd6ad35cb")
 			(effects
 				(font
 					(size 1 1)
@@ -4640,6 +4844,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C15849"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1df5a01c-bc20-43ef-95cb-b7505425c7cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/81a6aa6b-344b-4fbd-8218-eec7ca3f1299")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -4824,6 +5040,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "742112db-ad2f-46eb-94b2-0c58c3168cf8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C49661"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be0a8abf-dd98-4ae1-a5d1-138449d3b0f8")
 			(effects
 				(font
 					(size 1 1)
@@ -5127,6 +5355,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7b539fdf-26cb-47b5-93d8-e69a75ea3189")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1955709e-f7d3-4caa-82d7-b7f01500f7c3")
 			(effects
 				(font
 					(size 1 1)
@@ -6007,6 +6247,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C30878"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "991a4eb9-88c9-4fda-bd80-235502b8ca6d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/5a84a825-e5e7-4c96-905c-ee3ec42e236a")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -6468,6 +6720,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a623755f-b788-4174-aba1-aae30f63f370")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C15849"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0cf4453-fa4c-4056-87d3-21e75be6371a")
 			(effects
 				(font
 					(size 1 1)
@@ -7007,6 +7271,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C23345"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27a87bd6-7451-4253-a007-adb3e08ccf0e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/2af7e048-ab26-410e-b418-6ae4273b2634")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -7191,6 +7467,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5b36a171-4c7e-487c-96ef-d77ebfb5890d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "614df26d-f65e-45cd-8b9a-cd0048bb030b")
 			(effects
 				(font
 					(size 1 1)
@@ -7391,6 +7679,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf7ecfc0-84fd-4b73-b5ff-f15db7b72cfe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/aa250fa2-0f59-4700-be98-12240b656250")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -7575,6 +7876,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c0904952-fcf6-471d-91e9-b459b95d01a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49574cec-bff7-4153-bc59-a3be6740e581")
 			(effects
 				(font
 					(size 1 1)
@@ -7773,6 +8086,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e58b84ed-89f6-4861-8e89-590a125e850c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ef68358e-5a03-4262-ac30-398808e865dc")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -7957,6 +8282,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c20ef444-8771-4c73-8aa8-e6791022ef45")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C15849"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99dbf9aa-fe45-4cb6-aa64-0026e9ec9743")
 			(effects
 				(font
 					(size 1 1)
@@ -8155,6 +8492,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "240c9e53-6deb-4981-a7a3-764222bff634")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fc04e333-9b88-4f2e-a094-7c573ebb42cc")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -8339,6 +8688,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9f9c733f-fdfe-4f45-a60c-54e6bb1f23af")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C129980"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fabb1e92-4c43-4bf4-8e85-ef0a09b56d62")
 			(effects
 				(font
 					(size 1 1)
@@ -8827,6 +9188,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C12891"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8fac1dfb-07cc-47dd-9417-67eb3aaa68eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/4e4bfba4-569c-4973-a0bf-7d8058bbd69a")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -9011,6 +9384,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5703c9e0-c179-498d-a24d-5b6ef08f3194")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C30878"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd4135e8-2409-4fe1-9ee9-fd1163bdf707")
 			(effects
 				(font
 					(size 1 1)
@@ -9486,6 +9871,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C7519"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e99df9fd-d40a-4df7-9d43-70165c0eb166")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/4c209faf-d630-49c9-a086-e66820faf227")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -9924,6 +10321,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "adb1c6fc-acce-46bf-a928-cccdecfeb3c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C3020560"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1cfd5afb-7ea3-4e8e-a541-431cbf4b3332")
 			(effects
 				(font
 					(size 1 1)
@@ -10553,6 +10962,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C72443"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3d972ef-0af2-471d-92b6-3f27319cdd49")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/3161e764-18d8-4ff7-acca-eb6571ccdeae")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -10869,6 +11290,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c95d5ea5-f43d-4a02-b8dd-8429e363ff36")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a12851fd-f8ef-4ad9-aa9a-bc63b8ef012c")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -11053,6 +11486,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "97941490-45b5-4def-8be8-bc65593c05a1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C2238330"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b2ed9ab-b8cc-48c6-a0f3-655846f5981b")
 			(effects
 				(font
 					(size 1 1)
@@ -11251,6 +11696,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C860067"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "83b8700e-5621-4de8-a577-de2b3aed7bb4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/bd9fd80d-591e-4567-ae09-003610baaccc")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -11441,6 +11898,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1df0b9bc-fa16-4d39-89b0-71bb47f99d46")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C3013944"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0941b99a-68ac-4636-84c2-1def661713a7")
 			(effects
 				(font
 					(size 1 1)
@@ -13038,6 +13507,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C15849"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eea6dc7d-8a79-474f-b985-6a35f54554df")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/54e8bbe5-52f5-4713-98c7-1f15d8946e95")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -13222,6 +13703,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "38c109ad-034d-4b27-9dbc-21212bb16b1a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C15849"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66e9b260-791f-4faa-bb4d-eea5df2a8acd")
 			(effects
 				(font
 					(size 1 1)
@@ -13420,6 +13913,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2238330"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d354bca0-cb28-4776-ab60-2895f73d0914")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/38553b2b-7380-4627-a777-ea7c1f17936b")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -13604,6 +14109,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8e7f9fe8-e344-4c5c-95b7-2a334c921639")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C21190"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3715404c-be41-438c-bfb0-0205b4185603")
 			(effects
 				(font
 					(size 1 1)
@@ -13799,6 +14316,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "50ae9963-f167-4fb8-accc-317e30223ef3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C72443"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c520481-501b-4f4a-99aa-2ef0fba74055")
 			(effects
 				(font
 					(size 1 1)
@@ -14122,6 +14651,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C860067"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f93bfd1f-5971-4058-bfbc-f2c58939c7d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/bf9db216-d03f-414c-9984-a27c3b77ade3")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -14306,6 +14847,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0e02a14b-8eb9-44cb-88c3-adbc24c7793b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad9a0148-17fa-44e6-af87-16a378b1ab21")
 			(effects
 				(font
 					(size 1 1)
@@ -14504,6 +15057,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "efbbf1a0-50df-4e12-9bd5-59120b2a54c4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/2054addb-295e-4728-91f4-c48996d94ede")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -14688,6 +15253,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6c20fd69-e184-457e-823d-97c546ff742e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C23345"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d2748d5-4ad7-4533-b1b7-c8478b02d71c")
 			(effects
 				(font
 					(size 1 1)
@@ -14886,6 +15463,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C15849"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7f2d838-b4cd-401e-b9fa-59401988c0e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a4bea3fd-56e4-4b40-92a0-1569d38f6772")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -15077,6 +15666,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d880dcd-1701-4128-a045-53e79603f1f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/04f7fbad-60a4-4fa3-beca-286aa2f8e362")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -15261,6 +15862,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4197cc7e-5e56-404d-865c-d5635bc3d976")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C30878"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af835a50-a0d6-4400-8e67-cdb527da6887")
 			(effects
 				(font
 					(size 1 1)
@@ -15736,6 +16349,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C15850"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "679a38dc-c718-4b4b-91d7-55fb91193c46")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e13e4e49-0d98-491f-8aa8-27ad21266d67")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -15927,6 +16552,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C23186"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f7fd526-350d-4748-840d-0d5b8864e8a7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/29be3ae3-0e13-44b1-9928-95495b33b7c0")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -16111,6 +16748,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "21651111-723d-49a4-ab49-054cd8d41096")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C51118"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec21dd70-4a1d-415a-984d-c66bdcfafe91")
 			(effects
 				(font
 					(size 1 1)
@@ -16586,6 +17235,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C12891"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "159697b0-092a-4cc5-85ce-22f4a6682267")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/98abed60-33d9-4dd4-b1cd-89af91b80f46")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -16770,6 +17431,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "63304870-a30b-4df3-959d-8405d1fc8887")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C2238330"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2779f2fb-e11e-49e4-9b69-390a948ca61f")
 			(effects
 				(font
 					(size 1 1)
@@ -16968,6 +17641,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C23345"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75ce349c-9dd6-4459-a601-68cd9d5cafa0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/32c721e2-2589-4c90-8712-777b5ac69281")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -17152,6 +17837,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "740adb10-b535-45db-83b8-c5d5db214405")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C2238330"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b6890269-311b-411d-9fb4-df094b420419")
 			(effects
 				(font
 					(size 1 1)
@@ -17456,6 +18153,18 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C22775"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70ae8c78-4295-44ce-bacb-0aa69e553b62")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0fdb90e6-709d-4dce-af75-7769c86b9ede")
 		(sheetname "/")
 		(sheetfile "Reader.kicad_sch")
@@ -17640,6 +18349,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ea2aa349-07ee-4bf9-9593-726d7c5a6caa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7a1203d-b189-43f7-99f6-20a586d53a6b")
 			(effects
 				(font
 					(size 1 1)
