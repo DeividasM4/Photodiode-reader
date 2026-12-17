@@ -20,13 +20,16 @@ The BOM covers 55 or 63 board components plus the external heads. Use a BNC cabl
 
 ![Top copper and BNC plug clearance](Layout.png)
 
-The 80 × 78 mm board has top-side placement throughout, including vertical through-hole BNC jacks and J5. USB-C faces the top edge in the drawing. Coordinates below are in millimetres from the upper left, with Y increasing downward.
+The 70 × 70 mm board has top-side placement throughout, including vertical through-hole BNC jacks and J5. USB-C faces the top edge in the drawing. Coordinates below are in millimetres from the upper left, with Y increasing downward.
 
 | Feature | X | Y |
 | --- | --- | --- |
-| J1, J2, J3 centre contacts | 11 | 14, 39, 64 |
-| Four M3 clearance holes, Ø3.2 | 23, 76 | 4, 74 |
-| USB-C centreline at edge | 56.5 | 0 |
+| J1, J2, J3 centre contacts | 8.35 | 9.25, 34.25, 59.25 |
+| Left M3 holes, Ø3.2 | 15.6 | 21.25, 46.25 |
+| Right M3 holes, Ø3.2 | 62.5 | 6, 56 |
+| USB-C centreline at edge | 50.75 | 0 |
+
+J1–J3 use [HenryTech HL-BNC-KHDA, C19712152](https://jlcpcb.com/partdetail/HenryTech-HL_BNCKHDA/C19712152). Keep the project fp-lib-table, Reader_BNC.pretty and HL-BNC-KHDA.step together. The [drawing](https://atta.szlcsc.com/upload/public/pdf/source/20231222/C8B4E4D99B23C3A18123A3A5B62ADAF4.pdf) specifies a 12 mm square base, 10 mm square post pattern and 1.1 mm pins. The footprint uses five Ø1.30 mm finished holes and Ø2.30 mm pads. KiCad pad 1 is the centre contact, and all four shell posts share pad 2. The STEP is a simplified clearance model (14.5 mm above board, 3.5 mm tails). This jack has no bulkhead nut. Support the PCB against mating loads and check enclosure clearance. It requires the updated board drilling.
 
 At 25 mm pitch, two 16 mm collars leave 9 mm between them. The dashed circles are planning envelopes. Check the actual plug grips, bayonet rotation, panel thickness and wrench access before making an enclosure. The inner mounting holes are set back to clear the BNC hardware.
 
@@ -38,6 +41,7 @@ At 25 mm pitch, two 16 mm collars leave 9 mm between them. The dashed circles ar
 | B.Cu | Ground pour, negative supply, selected SPI and power routes |
 
 Both variants use the same copper. Check the two-head population omissions in the table above. KiCad 10.0.8 found zero DRC violations, unconnected items or schematic parity issues after zone refill. Repeat with `kicad-cli pcb drc --refill-zones --schematic-parity --exit-code-violations Reader.kicad_pcb`.
+
 
 **Before fabrication** confirm the fabricator's 1.6 mm stackup and impedance. The main USB pair is 0.18 mm wide with 0.20 mm edge gap over In1, with local fanout at the pads. Adjust for 90 Ω differential on the selected stackup. Review the oscillator land difference below, module thermal pad drilling (0.20 mm), tenting and assembly process. Ordinary routing vias are 0.55/0.25 mm. Validate the actual mating parts, TIA stability, dark noise and switching pickup on hardware.
 
@@ -54,9 +58,9 @@ U8 generates approximately −230 mV for the three amplifier negative supplies. 
 
 | Signal | ESP32-S3 GPIO | Connection |
 | --- | --- | --- |
-| CS / SCLK / DIN / DOUT | 10 / 12 / 11 / 13 | SPI from MCU perspective uses MOSI on 11 and MISO on 13 |
-| DRDY | 9 | Timestamp the ADC ready edge |
-| SYNC/RESET | 14 | Active low, normally high |
+| CS / SCLK / DIN / DOUT | 21 / 13 / 11 / 12 | SPI from MCU perspective uses MOSI on 11 and MISO on 12 |
+| DRDY | 14 | Timestamp the ADC ready edge |
+| SYNC/RESET | 45 | Active low, normally high |
 | Position marker | 4 | J5 pin 1, common ground on pin 2 |
 | USB D− / D+ | 19 / 20 | Native USB |
 
@@ -73,9 +77,9 @@ J5 is an optional 2.54 mm female socket for a short, shared-ground 3.3 V push-pu
 - Check +3.3 V analog, +3.3 V digital and VNEG under load. U6 feeds AVDD, the TIAs and U8. U7 feeds DVDD, Y1 and the ESP32-S3-WROOM-1U-N8R2 (8 MB flash, 2 MB PSRAM). Leave the external antenna connector unused with radios disabled. SW1 resets the module. Hold SW2 during reset for ROM download. Verify USB inrush, current budget and rail sequencing.
 - Keep the LM7705 flying and reservoir capacitor loops short and remote from summing nodes. Check effective capacitance under bias and measure charge-pump spurs with dark inputs. Keep an uninterrupted ground plane and separate noisy return paths from the BNC inputs. Evaluate table, USB and motor ground loops. There is no galvanic isolation or detector surge clamp.
 - Place D1 at J4, R11/R12 at U5 and R15 at Y1. Check 90 Ω USB differential routing. Keep CLKIN short. Use local ADC bypassing including 220 nF at CAP. Check amplifier stability with the actual cables and detectors. Test with calibrated current sinks at 0, 0.1, 1, 10 and 100 µA.
-- All footprints reference standard KiCad 3D models. Y1 uses the SG8002LB 5032 package model as a mechanical proxy for FD0810004. Its pad centres match 2.54 × 2.2 mm. KiCad pads are 1.6 × 1.5 mm versus the FD drawing's 1.7 × 1.5 mm nominal lands. Review before layout. Confirm BNC clearance, socket orientation, stock and assembly availability before ordering.
+- J1–J3 use the local STEP. Other footprints reference standard KiCad models. Y1 uses the SG8002LB 5032 package model as a mechanical proxy for FD0810004. Its pad centres match 2.54 × 2.2 mm. KiCad pads are 1.6 × 1.5 mm versus the FD drawing's 1.7 × 1.5 mm nominal lands. Review before layout. Confirm BNC clearance, socket orientation, stock and assembly availability before ordering.
 
-KiCad 10.0.8 ERC passed with zero errors and warnings. Run `kicad-cli sch erc --exit-code-violations Reader.kicad_sch` and `python3 verify.py` after edits. These check connectivity, pad numbering, model references and BOM consistency. They do not establish mechanical fit or measurement accuracy.
+KiCad 10.0.8 ERC reports two errors and three warnings, unchanged by the connector swap. Run `kicad-cli sch erc --exit-code-violations Reader.kicad_sch` and `python3 verify.py` after edits. These check connectivity, pad numbering, model references and BOM consistency. They do not establish mechanical fit or measurement accuracy.
 
 ## References
 

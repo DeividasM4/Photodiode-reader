@@ -25,7 +25,7 @@ for net in tree.findall(".//net"):
 
 for comp in tree.findall(".//comp"):
     lib, name = comp.findtext("footprint").split(":")
-    file = base / (lib + ".pretty") / (name + ".kicad_mod")
+    file = (Path(".") if lib == "Reader_BNC" else base) / (lib + ".pretty") / (name + ".kicad_mod")
     footprint = file.read_text(encoding="utf-8")
     pads = set(re.findall(r'\(pad "([^"]+)"', footprint))
     assert pads == pins[comp.get("ref")], file
@@ -44,8 +44,8 @@ for group in [
     "U1.3 U2.3 U3.3 U8.2 U8.3 U8.5 Y1.2 C10.2 C25.2 C26.2",
     "U8.6 U1.2 U2.2 U3.2 C26.1 C28.1 C29.1 C30.1",
     "U8.1 C24.1", "U8.8 C24.2", "U8.7 C25.1", "U4.18 C10.1",
-    "U4.12 U5.18 R7.2", "U4.14 U5.20", "U4.16 U5.19",
-    "U4.15 U5.21", "U4.13 U5.17", "U4.11 U5.22 R8.1",
+    "U4.12 U5.23 R7.2", "U4.14 U5.21", "U4.16 U5.19",
+    "U4.15 U5.20", "U4.13 U5.22", "U4.11 U5.26 R8.1",
     "Y1.3 R15.1", "R15.2 U4.17", "J5.1 R16.2 R17.1", "U5.4 R16.1",
     "U5.13 R11.1", "U5.14 R12.1", "D1.1 J4.A7 J4.B7",
     "D1.3 J4.A6 J4.B6", "D1.6 R11.2", "D1.4 R12.2",

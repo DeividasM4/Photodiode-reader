@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "Reader_BNC")(type "KiCad")(uri "${KIPRJMOD}/Reader_BNC.pretty")(options "")(descr "HenryTech BNC")))

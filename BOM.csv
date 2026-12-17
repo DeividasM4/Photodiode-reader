@@ -1,5 +1,5 @@
 References,Qty 2ch,Qty 3ch,Value,MPN,Source,Order link,KiCad footprint
-J1 J2 J3,2,3,BNC,031-5539,TME,https://www.tme.eu/en/details/031-5539/bnc-connectors/amphenol-rf/,Connector_Coaxial:BNC_Amphenol_031-5539_Vertical
+J1 J2 J3,2,3,BNC,HL-BNC-KHDA,C19712152,https://jlcpcb.com/partdetail/HenryTech-HL_BNCKHDA/C19712152,Reader_BNC:BNC_HenryTech_HL-BNC-KHDA_Vertical
 U1 U2 U3,2,3,OPA333,OPA333AIDBVR,C30878,https://www.lcsc.com/product-detail/C30878.html,Package_TO_SOT_SMD:SOT-23-5
 R1 R3 R5,2,3,10k 0.1%,RT0603BRB0710KL,C860067,https://www.lcsc.com/product-detail/C860067.html,Resistor_SMD:R_0603_1608Metric
 C1 C2 C4 C5 C7 C8,4,6,10n C0G,C0805X103J3GECAUTO,C2238330,https://www.lcsc.com/product-detail/C2238330.html,Capacitor_SMD:C_0805_2012Metric

@@ -10,7 +10,7 @@
 		(rev "B • Prototype")
 	)
 	(lib_symbols
-		(symbol "Reader:031-5539"
+		(symbol "Reader:HL-BNC-KHDA"
 			(pin_numbers
 				(hide yes)
 			)
@@ -33,7 +33,7 @@
 					)
 				)
 			)
-			(property "Value" "031-5539"
+			(property "Value" "HL-BNC-KHDA"
 				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -43,7 +43,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_Coaxial:BNC_Amphenol_031-5539_Vertical"
+			(property "Footprint" "Reader_BNC:BNC_HenryTech_HL-BNC-KHDA_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -76,7 +76,7 @@
 					)
 				)
 			)
-			(symbol "031-5539_0_1"
+			(symbol "HL-BNC-KHDA_0_1"
 				(circle
 					(center 0 0)
 					(radius 2.54)
@@ -89,7 +89,7 @@
 					)
 				)
 			)
-			(symbol "031-5539_1_1"
+			(symbol "HL-BNC-KHDA_1_1"
 				(pin passive line
 					(at 5.08 0 180)
 					(length 5.08)
@@ -6863,7 +6863,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Reader:031-5539")
+		(lib_id "Reader:HL-BNC-KHDA")
 		(at 22.86 157.48 0)
 		(unit 1)
 		(body_style 1)
@@ -6893,7 +6893,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:BNC_Amphenol_031-5539_Vertical"
+		(property "Footprint" "Reader_BNC:BNC_HenryTech_HL-BNC-KHDA_Vertical"
 			(at 22.86 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -6924,7 +6924,7 @@
 				)
 			)
 		)
-		(property "MPN" "031-5539"
+		(property "MPN" "HL-BNC-KHDA"
 			(at 22.86 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -6935,7 +6935,18 @@
 				)
 			)
 		)
-		(property "Source" "TME"
+		(property "Source" "C19712152"
+			(at 22.86 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "LCSC Part #" "C19712152"
 			(at 22.86 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -10287,7 +10298,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Reader:031-5539")
+		(lib_id "Reader:HL-BNC-KHDA")
 		(at 22.86 43.18 0)
 		(unit 1)
 		(body_style 1)
@@ -10317,7 +10328,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:BNC_Amphenol_031-5539_Vertical"
+		(property "Footprint" "Reader_BNC:BNC_HenryTech_HL-BNC-KHDA_Vertical"
 			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10348,7 +10359,7 @@
 				)
 			)
 		)
-		(property "MPN" "031-5539"
+		(property "MPN" "HL-BNC-KHDA"
 			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10359,7 +10370,18 @@
 				)
 			)
 		)
-		(property "Source" "TME"
+		(property "Source" "C19712152"
+			(at 22.86 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "LCSC Part #" "C19712152"
 			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12715,7 +12737,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Reader:031-5539")
+		(lib_id "Reader:HL-BNC-KHDA")
 		(at 22.86 100.33 0)
 		(unit 1)
 		(body_style 1)
@@ -12745,7 +12767,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:BNC_Amphenol_031-5539_Vertical"
+		(property "Footprint" "Reader_BNC:BNC_HenryTech_HL-BNC-KHDA_Vertical"
 			(at 22.86 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -12776,7 +12798,7 @@
 				)
 			)
 		)
-		(property "MPN" "031-5539"
+		(property "MPN" "HL-BNC-KHDA"
 			(at 22.86 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -12787,7 +12809,18 @@
 				)
 			)
 		)
-		(property "Source" "TME"
+		(property "Source" "C19712152"
+			(at 22.86 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "LCSC Part #" "C19712152"
 			(at 22.86 100.33 0)
 			(hide yes)
 			(show_name no)
